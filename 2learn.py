@@ -1,3 +1,4 @@
+#huynh thinh da1
 import sqlite3 as sq
 
 DB_NAME = "student.db"
